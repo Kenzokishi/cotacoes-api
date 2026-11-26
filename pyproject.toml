@@ -1,0 +1,16 @@
+[project]
+name = "cotacoes-api"
+version = "1.0.0"
+description = "Mapa de cotação: compara propostas de fornecedores pela mediana e exporta para Excel"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
